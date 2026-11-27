@@ -6,12 +6,13 @@ Q1: FIND HIGHEST AND LOWEST ELEMENT OF AN ARRAY
 
 int main()
 {
-  int num[5];
-
+  int num[5]={0};
+  
+ // entering data to array
      for (int i = 0; i < 5; i++)
      {
       printf("enter the value of num[%d]:\n",i);
-      scanf("%d",&num[i]);
+      scanf(" %d",&num[i]);
      }
   
 //highest value
@@ -22,7 +23,7 @@ int main()
        {
         highest=num[i];
        }
-        
+     }
 //lowest value
      int lowest =num[0];
       for (int i = 1; i < 5; i++)
@@ -35,14 +36,6 @@ int main()
 
       printf("highest number of array is:%d\n\n",highest);
       printf("lowest number of array is:%d\n\n",lowest);
-
-       return 0;
-      }
-      
-    
-
-
-
 
 
 
