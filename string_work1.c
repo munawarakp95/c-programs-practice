@@ -11,8 +11,9 @@ int main()
 {
   char name[20];  
   int i=0;
+
   printf("what is your name?\n");
-  scanf("%19s",name);  
+  scanf("%19s",name);   //19s used to prevent buffer overflow(space for null character)
     
 //for loop methode
    
