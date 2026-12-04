@@ -19,7 +19,18 @@ int main()
     b=a-b;
     a=a-b;
     
-    printf("AFTER SWAPPING:\n\n");
+    printf("AFTER SWAPPING USING ARITHMATIC METHODE:\n\n");
     printf("a:%d,b:%d\n\n",a,b);
-    return 0;
+   
+
+    //XOR METHODE
+
+    a=a^b;
+    b=a^b;
+    a=a^b;
+    printf("AFTER SWAPPING USING XOR METHODE:\n\n");
+    printf("a:%d,b:%d\n\n",a,b);  //Here results will be original a and b value(swapped again).
+   
+
+     return 0;
 }
